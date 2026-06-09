@@ -216,3 +216,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.env
+.DS_Store
+
+# Temp extraction
+_docx_extract.txt
+_temp_copy.docx

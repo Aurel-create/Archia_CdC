@@ -1,0 +1,3 @@
+"""Modèle SQLAlchemy — documents. Dev A."""
+
+# TODO Phase 1 : id, org_id, filename, storage_key, mime_type, status, ocr_text, ...

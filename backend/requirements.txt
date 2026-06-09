@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+alembic
+asyncpg
+python-jose[cryptography]
+passlib[argon2]
+pytesseract
+pillow
+httpx
+arq
+pydantic-settings
