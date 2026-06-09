@@ -1,0 +1,19 @@
+name: Frontend CI
+
+on:
+  pull_request:
+    paths:
+      - 'frontend/**'
+      - 'shared/**'
+  push:
+    branches: [main]
+    paths:
+      - 'frontend/**'
+
+jobs:
+  placeholder:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Frontend CI placeholder
+        run: echo "Frontend CI — à implémenter par Dev B (Phase 0 étape 8)"
